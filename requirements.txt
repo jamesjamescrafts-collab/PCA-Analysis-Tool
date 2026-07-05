@@ -1,0 +1,8 @@
+# Runtime dependencies. Canonical source is pyproject.toml; this file is a
+# convenience mirror for `pip install -r requirements.txt`.
+# For the packaged install (recommended) use: pip install -e .
+numpy>=1.23
+pandas>=1.5
+matplotlib>=3.6
+# Optional: enables HDF5 caching/export (or: pip install -e ".[hdf5]")
+h5py>=3.7
